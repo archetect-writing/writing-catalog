@@ -1,0 +1,11 @@
+---
+description: "Writing Catalog"
+authors: ["Jimmie Fulton <jimmie.fulton@gmail.com>"]
+
+requires:
+  archetect: "3.0.0"
+
+catalog:
+  example:
+    description: "Example entry — replace with your archetypes"
+    source: "https://github.com/archetect-common/dot-gitignore-archetype.git"
